@@ -1,0 +1,5 @@
+- Chạy Index
+- Bấm login
+- Nhập email: kn537190@gmail.com
+- Nhập Mật khẩu: KhangDemo2026
+- Bấm đăng nhập
